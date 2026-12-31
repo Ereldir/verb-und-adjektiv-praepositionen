@@ -1,6 +1,6 @@
 # Verb und Adjektiv Präpositionen
 
-**Arbeitstitel für die spätere App:** Kasusfest
+**Arbeitstitel für die spätere App:** Verb und Adjektiv Präpositionen Trainer
 
 Übungs-App für deutsche Verben und Adjektive mit fester Präposition und Kasus. Acht Seiten, zwei Ebenen (Wort und Satz), Erklärung zu jeder Antwort. Läuft auf Handy und Computer, nach dem ersten Öffnen auch ohne Internet.
 
