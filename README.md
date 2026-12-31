@@ -1,8 +1,8 @@
-# Deutsch-Trainer
+# Verb und Adjektiv Präpositionen
 
 Übungs-App für deutsche Verben und Adjektive mit fester Präposition und Kasus. Acht Seiten, zwei Ebenen (Wort und Satz), Erklärung zu jeder Antwort. Läuft auf Handy und Computer, nach dem ersten Öffnen auch ohne Internet.
 
-**App:** https://ereldir.github.io/Deutsch-Trainer/
+**App:** https://ereldir.github.io/verb-und-adjektiv-praepositionen/
 
 ## Auf dem Handy installieren
 
