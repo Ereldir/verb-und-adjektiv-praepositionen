@@ -9,7 +9,7 @@
 - **iPhone:** Link in Safari öffnen, Teilen, „Zum Home-Bildschirm“.
 - **Android:** Link in Chrome öffnen, Menü, „App installieren“ oder „Zum Startbildschirm hinzufügen“.
 
-Die laufende Runde wird nur auf dem eigenen Gerät gespeichert. Es werden keine Daten gesendet.
+Die laufende Runde wird nur auf dem eigenen Gerät gespeichert. Die App sendet sie nirgendwohin.
 
 ## Dateien
 
@@ -19,3 +19,11 @@ Die laufende Runde wird nur auf dem eigenen Gerät gespeichert. Es werden keine 
 | `sw.js` | Offline-Speicher |
 | `manifest.webmanifest`, `icons/` | Name und Symbol der installierten App |
 | `fonts/` | Bricolage Grotesque und Atkinson Hyperlegible (SIL Open Font License) |
+
+## Rechtliches
+
+© 2026 Ereldir. Alle Rechte vorbehalten.
+
+- [Datenschutz](PRIVACY.md)
+- [Urheberrecht](LICENSE.md)
+- [Marken](TRADEMARKS.md)
