@@ -1,6 +1,6 @@
 // Keeps the whole trainer on the device so it works offline.
 // Raise the version when a file other than index.html changes.
-const CACHE = "deutsch-trainer-v1";
+const CACHE = "praepositionen-v2";
 const FILES = [
   "./", "manifest.webmanifest",
   "fonts/bricolage-grotesque.woff2", "fonts/atkinson-400-normal.woff2", "fonts/atkinson-700-normal.woff2", "fonts/atkinson-400-italic.woff2",
@@ -12,7 +12,7 @@ self.addEventListener("install", e => {
 });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k.startsWith("deutsch-trainer-") && k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k.startsWith("praepositionen-") && k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
