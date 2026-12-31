@@ -1,5 +1,7 @@
 # Verb und Adjektiv Präpositionen
 
+**Arbeitstitel für die spätere App:** Kasusfest
+
 Übungs-App für deutsche Verben und Adjektive mit fester Präposition und Kasus. Acht Seiten, zwei Ebenen (Wort und Satz), Erklärung zu jeder Antwort. Läuft auf Handy und Computer, nach dem ersten Öffnen auch ohne Internet.
 
 **App:** https://ereldir.github.io/verb-und-adjektiv-praepositionen/
@@ -27,3 +29,16 @@ Die laufende Runde wird nur auf dem eigenen Gerät gespeichert. Die App sendet s
 - [Datenschutz](PRIVACY.md)
 - [Urheberrecht](LICENSE.md)
 - [Marken](TRADEMARKS.md)
+
+## Impressum
+
+Vorläufige Fassung. Die Angaben in eckigen Klammern werden ergänzt, bevor die App in einem App Store erscheint.
+
+| | |
+|---|---|
+| **Anbieter** | Ereldir [später: Vor- und Nachname] |
+| **Anschrift** | [Straße und Hausnummer, PLZ und Ort, Land] |
+| **E-Mail** | [E-Mail-Adresse] |
+| **Telefon** | [Telefonnummer] |
+
+Kontakt bis dahin: [über GitHub](https://github.com/Ereldir/verb-und-adjektiv-praepositionen/issues). Einträge dort sind öffentlich, bitte keine persönlichen Daten hineinschreiben.
